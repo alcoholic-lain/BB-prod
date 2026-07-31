@@ -1,0 +1,5 @@
+requests>=2.25.0
+xmltodict
+colorama
+browser-cookie3
+beautifulsoup4

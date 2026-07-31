@@ -1,0 +1,13 @@
+[project]
+name = "bb-prod"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "browser-cookie3>=0.20.1",
+    "colorama>=0.4.6",
+    "requests>=2.25.0",
+    "xmltodict>=1.0.4",
+]
